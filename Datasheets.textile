@@ -1,7 +1,3 @@
-<h4>Datasheets</h4>
-
-***
-
 <h6>TM4C123GXL Launchpad</h6>
 "User Manual":https://drive.google.com/open?id=0B5-OzQtY_biLWFFRdV9ZLW1pNEE
 
