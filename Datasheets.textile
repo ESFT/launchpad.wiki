@@ -20,5 +20,4 @@
 "Datasheet":https://drive.google.com/open?id=0B5-OzQtY_biLY3hveTBPeVU4YUk
 
 <h6>Transceiver</h6>
-"Datasheet":https://drive.google.com/open?id=0B5-OzQtY_biLRFFnOWlwVXRPZ1k
-"Commands":https://drive.google.com/open?id=0B5-OzQtY_biLUkwySHVPajZLSEk
+"Datasheet":https://drive.google.com/open?id=0B5-OzQtY_biLNzlLMHJaUFZyVTA
