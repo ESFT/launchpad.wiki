@@ -27,3 +27,6 @@
 
 <h6>Ematch</h6>
 "Datasheet":https://drive.google.com/open?id=1iUqi3eGfLflcdu9Q5N4NK8OdZo4Hfi7tBc48y3gZs4c
+
+<h6>RTL-SDR</h6>
+"Chip Datasheet":https://drive.google.com/open?id=0B5-OzQtY_biLOUFXM1hlaElza2s
